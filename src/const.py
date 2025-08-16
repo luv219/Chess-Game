@@ -1,0 +1,8 @@
+#Screen dimensions
+SCREEN_WIDTH = 500
+SCREEN_HEIGHT = 500
+
+#Grid dimensions
+ROWS=8
+COLS=8
+SQSIZE=SCREEN_WIDTH // COLS
