@@ -1,8 +1,12 @@
-#Screen dimensions
-SCREEN_WIDTH = 500
-SCREEN_HEIGHT = 500
+# ---------
+# CONSTANTS
+# ---------
 
-#Grid dimensions
-ROWS=8
-COLS=8
-SQSIZE=SCREEN_WIDTH // COLS
+# Screen dimensions
+WIDTH = 800
+HEIGHT = 800
+
+# Board dimensions
+COLS = 8
+ROWS = 8
+SQSIZE = WIDTH // COLS
